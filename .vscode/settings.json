@@ -1,0 +1,8 @@
+{
+    "C_Cpp.errorSquiggles": "disabled",
+    "files.associations": {
+        "fstream": "cpp",
+        "ios": "cpp",
+        "locale": "cpp"
+    }
+}
